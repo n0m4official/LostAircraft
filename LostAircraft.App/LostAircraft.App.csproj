@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <NuGetAuditMode>direct</NuGetAuditMode>
+    <NuGetAudit>True</NuGetAudit>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Assets\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LostAircraft.Core\LostAircraft.Core.csproj" />
+    <ProjectReference Include="..\LostAircraft.Infrastructure\LostAircraft.Infrastructure.csproj" />
+    <ProjectReference Include="..\LostAircraft.Simulation\LostAircraft.Simulation.csproj" />
+  </ItemGroup>
+
+</Project>

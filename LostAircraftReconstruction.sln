@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LostAircraft.App", "LostAircraft.App\LostAircraft.App.csproj", "{A1B18E9A-EEF2-4FE6-9FA4-C1FC4C31CBDA}"
+	ProjectSection(ProjectDependencies) = postProject
+		{47D4F651-E0D1-4D07-A471-DC1E40862606} = {47D4F651-E0D1-4D07-A471-DC1E40862606}
+		{A9FDA5FF-2431-4D3B-9E74-982492ED35CA} = {A9FDA5FF-2431-4D3B-9E74-982492ED35CA}
+		{C342C04C-74D0-4557-8557-AA276A912326} = {C342C04C-74D0-4557-8557-AA276A912326}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LostAircraft.Core", "LostAircraft.Core\LostAircraft.Core.csproj", "{47D4F651-E0D1-4D07-A471-DC1E40862606}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LostAircraft.Simulation", "LostAircraft.Simulation\LostAircraft.Simulation.csproj", "{A9FDA5FF-2431-4D3B-9E74-982492ED35CA}"
+	ProjectSection(ProjectDependencies) = postProject
+		{47D4F651-E0D1-4D07-A471-DC1E40862606} = {47D4F651-E0D1-4D07-A471-DC1E40862606}
+		{C342C04C-74D0-4557-8557-AA276A912326} = {C342C04C-74D0-4557-8557-AA276A912326}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LostAircraft.Infrastructure", "LostAircraft.Infrastructure\LostAircraft.Infrastructure.csproj", "{C342C04C-74D0-4557-8557-AA276A912326}"
+	ProjectSection(ProjectDependencies) = postProject
+		{47D4F651-E0D1-4D07-A471-DC1E40862606} = {47D4F651-E0D1-4D07-A471-DC1E40862606}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1B18E9A-EEF2-4FE6-9FA4-C1FC4C31CBDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B18E9A-EEF2-4FE6-9FA4-C1FC4C31CBDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B18E9A-EEF2-4FE6-9FA4-C1FC4C31CBDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B18E9A-EEF2-4FE6-9FA4-C1FC4C31CBDA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{47D4F651-E0D1-4D07-A471-DC1E40862606}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47D4F651-E0D1-4D07-A471-DC1E40862606}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47D4F651-E0D1-4D07-A471-DC1E40862606}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47D4F651-E0D1-4D07-A471-DC1E40862606}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9FDA5FF-2431-4D3B-9E74-982492ED35CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9FDA5FF-2431-4D3B-9E74-982492ED35CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9FDA5FF-2431-4D3B-9E74-982492ED35CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9FDA5FF-2431-4D3B-9E74-982492ED35CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C342C04C-74D0-4557-8557-AA276A912326}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C342C04C-74D0-4557-8557-AA276A912326}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C342C04C-74D0-4557-8557-AA276A912326}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C342C04C-74D0-4557-8557-AA276A912326}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F57A3E51-F1F5-4E04-94CC-50280D56F23C}
+	EndGlobalSection
+EndGlobal
