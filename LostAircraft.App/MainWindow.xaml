@@ -1,32 +1,7 @@
 ﻿<Window x:Class="LostAircraft.App.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Lost Aircraft Reconstruction (MVP)" Width="1100" Height="700">
-    <Grid>
-        <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="320"/>
-            <ColumnDefinition Width="*"/>
-        </Grid.ColumnDefinitions>
-
-        <!-- Left panel -->
-        <StackPanel Grid.Column="0" Margin="12" VerticalAlignment="Top">
-            <TextBlock FontSize="18" FontWeight="SemiBold" Text="Case Controls"/>
-            <TextBlock Margin="0,10,0,0" Text="Particles"/>
-            <Slider x:Name="ParticlesSlider" Minimum="200" Maximum="8000" Value="1500" TickFrequency="200" IsSnapToTickEnabled="True"/>
-            <TextBlock Margin="0,10,0,0" Text="Endurance (hours)"/>
-            <Slider x:Name="EnduranceSlider" Minimum="0.5" Maximum="6" Value="2" TickFrequency="0.5" IsSnapToTickEnabled="True"/>
-            <TextBlock Margin="0,10,0,0" Text="Wind speed (km/h)"/>
-            <Slider x:Name="WindSlider" Minimum="0" Maximum="120" Value="30" TickFrequency="5" IsSnapToTickEnabled="True"/>
-
-            <Button Margin="0,14,0,0" Height="40" Content="Run Simulation" Click="RunSimulation_Click"/>
-            <Button Margin="0,8,0,0" Height="34" Content="Save Case" Click="SaveCase_Click"/>
-            <Button Margin="0,6,0,0" Height="34" Content="Load Case" Click="LoadCase_Click"/>
-            <TextBlock x:Name="StatusText" Margin="0,10,0,0" TextWrapping="Wrap"/>
-        </StackPanel>
-
-        <!-- Map area -->
-        <Border Grid.Column="1" Margin="12" CornerRadius="12" BorderThickness="1" BorderBrush="Gray">
-            <Canvas x:Name="MapCanvas" Background="#111"/>
-        </Border>
-    </Grid>
+        xmlns:views="clr-namespace:LostAircraft.App.Views"
+        Title="Lost Aircraft Reconstruction" Width="1100" Height="700">
+    <views:MainView/>
 </Window>

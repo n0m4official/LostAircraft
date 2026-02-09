@@ -1,27 +1,13 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Shapes;
+﻿using System.Windows.Controls;
+using LostAircraft.App.ViewModels;
 
-namespace LostAircraft.App.Views
+namespace LostAircraft.App.Views;
+
+public partial class MainView : UserControl
 {
-	/// <summary>
-	/// Interaction logic for MainView.xaml
-	/// </summary>
-	public partial class MainView : Window
+	public MainView()
 	{
-		public MainView()
-		{
-			InitializeComponent();
-		}
+		InitializeComponent();
+		DataContext = new MainViewModel();
 	}
 }

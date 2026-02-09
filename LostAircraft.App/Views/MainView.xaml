@@ -1,12 +1,40 @@
-﻿<Window x:Class="LostAircraft.App.Views.MainView"
-        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:LostAircraft.App.Views"
-        mc:Ignorable="d"
-        Title="MainView" Height="450" Width="800">
+﻿<UserControl x:Class="LostAircraft.App.Views.MainView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:controls="clr-namespace:LostAircraft.App.Controls">
     <Grid>
-        
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="320"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="0" Margin="12">
+            <TextBlock FontSize="18" FontWeight="SemiBold" Text="Controls"/>
+
+            <TextBlock Margin="0,10,0,0" Text="Particles"/>
+            <TextBox Text="{Binding Settings.ParticleCount, UpdateSourceTrigger=PropertyChanged}" />
+
+            <TextBlock Margin="0,10,0,0" Text="Endurance (hours)"/>
+            <TextBox Text="{Binding CurrentCase.EnduranceHours, UpdateSourceTrigger=PropertyChanged}" />
+
+            <TextBlock Margin="0,10,0,0" Text="Wind speed (km/h)"/>
+            <TextBox Text="{Binding CurrentCase.WindSpeedKmh, UpdateSourceTrigger=PropertyChanged}" />
+
+            <Button Margin="0,12,0,0" Height="40" Content="Run" Command="{Binding RunCommand}"/>
+            <CheckBox Margin="0,4,0,0" Content="Show heatmap" IsChecked="{Binding ShowHeatmap}"/>
+            <CheckBox Margin="0,4,0,0" Content="Show dots" IsChecked="{Binding ShowDots}"/>
+            <Button Margin="0,6,0,0" Height="32" Content="Save (case.json)" Command="{Binding SaveCommand}"/>
+            <Button Margin="0,6,0,0" Height="32" Content="Load (case.json)" Command="{Binding LoadCommand}"/>
+
+            <TextBlock Margin="0,10,0,0" Text="{Binding Status}" TextWrapping="Wrap"/>
+        </StackPanel>
+
+        <Border Grid.Column="1" Margin="12" CornerRadius="12" BorderBrush="Gray" BorderThickness="1">
+            <controls:MapCanvasControl Heatmap="{Binding Heatmap}" 
+                                       Result="{Binding Result}" 
+                                       Case="{Binding CurrentCase}"
+                                       ShowHeatmap="{Binding ShowHeatmap}"
+                                       ShowDots="{Binding ShowDots}"/>
+        </Border>
     </Grid>
-</Window>
+</UserControl>
